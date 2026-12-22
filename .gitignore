@@ -1,0 +1,4 @@
+# Data files and generated predictions stay local
+Data/
+StackingEnsemble.csv
+.ipynb_checkpoints/

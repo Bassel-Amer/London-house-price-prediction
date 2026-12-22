@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+missingno
+haversine
+scipy
+scikit-learn
+xgboost
+catboost
+lightgbm
+optuna
+jupyter
